@@ -181,6 +181,7 @@ We welcome researchers to share related work to enrich this list or provide insi
 - (arXiv 2024) **Think-on-Graph 2.0: Deep and Faithful Large Language Model Reasoning with Knowledge-guided Retrieval Augmented Generation** [[Paper]](https://arXiv.org/abs/2407.10805)
 
 ### Hybrid GraphRAG
+- (arXiv 2026) **Ontology-RAG: Zero-LLM-Index Subject–Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning** [[Paper]](https://arxiv.org/abs/2612.05414) [[Code]](https://github.com/WillCaptain/Ontology-RAG)
 - (NAACL 2025) **Knowledge Graph-Guided Retrieval Augmented Generation** [[Paper]](https://arxiv.org/abs/2502.06864)
 - (ACL 2024 Findings) **HybGRAG: Hybrid Retrieval-Augmented Generation on Textual and Relational Knowledge Bases**[[Paper]](https://arxiv.org/abs/2412.16311)
 - (arXiv 2024) **Graph of Records: Boosting Retrieval Augmented Generation for Long-context Summarization with Graphs** [[Paper]](https://arXiv.org/abs/2410.11001)
