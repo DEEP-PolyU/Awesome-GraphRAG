@@ -162,6 +162,7 @@ We welcome researchers to share related work to enrich this list or provide insi
 - (SIGIR 2019) **Answering complex questions by joining multi-document evidence with quasi knowledge graphs** [[Paper]](https://dl.acm.org/doi/10.1145/3331184.3331252)
 
 #### GraphRAG with Existing KGs
+- (ISCC 2026) **Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning** [[Paper]](https://arxiv.org/abs/2611.09414)
 - (arXiv 2025) **GraphSearch: An Agentic Deep Searching Workflow for Graph Retrieval-Augmented Generation** [[Paper]](https://arxiv.org/abs/2509.22009)
 - (arXiv 2025) **Detecting Hallucinations in Graph Retrieval-Augmented Generation via Attention Patterns and Semantic Alignment** [[Paper]](https://arxiv.org/abs/2512.09148)
 - （arXiv 2025） **Inference Scaled GraphRAG: Improving Multi Hop Question Answering on Knowledge Graphs** [[Paper]](https://arxiv.org/abs/2506.19967)
